@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google form</title>
+</head>
+<body>
+  <table border="2" cellspacing="4" cellpadding="30" align="center">
+    <form method="get" action=" abc" align="left">
+      <tr>
+        <th colspan="2" align="center" bgcolor="#ddd"> Pizza shop</th>
+      </tr>
+
+      <tr>
+        <td>Name</td>
+        <td>
+
+          <input type="text" name="Uname" id="user" autofocus required>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Topping</td>
+        <td>
+          <label for="Topping">
+            <div>
+              <input type="radio" checked name="Topping" value="Supreme" id="Topping">Supreme
+          </label>
+          </div>
+          <label for="Toppings">
+            <input type="radio" checked name="Topping" value="Vegetarian" id="Toppings">Vegetarian </label>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Extras</td>
+        <td>
+          <label for="check">
+            <input type="checkbox" name="Chesse" id="check">Chesse
+            <input type="checkbox" name="other">other
+
+          </label>
+        </td>
+      </tr>
+
+      <tr>
+        <td>Extras</td>
+        <td>
+          <label for="Pizza"></label>
+          <select name="Pizza">
+            <option>Small</option>
+            <option>Medium</option>
+            <option>Large</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <div>
+          <td colspan="2" align="center">Commat <br>
+            <label for="commat">
+              <textarea name="Pizza" id="commat" rows="6" cols="20"></textarea></label>
+          </td>
+        </div>
+      </tr>
+
+      <tr>
+        <td colspan="2" align="left">
+          <input type="submit" value="Order">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+  </table>
+  </form>
+</body>
+
+</html>
